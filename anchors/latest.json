@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "count": 24980,
-  "headSeq": 24980,
-  "headHash": "ce86d00394908e23d8eae5b6c634f9b4e9769fce4ac4f47d43989a64b473b821",
-  "at": "2026-12-24T14:32:31.359Z",
-  "anchoredAt": "2026-12-24T14:32:40Z"
+  "count": 25071,
+  "headSeq": 25071,
+  "headHash": "2032e6ba274c29c060c09784b769887c961b4d6a5eaf542e197fe0554e083e9f",
+  "at": "2026-12-24T17:54:23.612Z",
+  "anchoredAt": "2026-12-24T20:23:28Z"
 }
